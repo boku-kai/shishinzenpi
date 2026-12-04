@@ -1,0 +1,91 @@
+{
+ "id": "w186",
+ "repo": "shishinzenpi",
+ "repository": "https://github.com/boku-kai/shishinzenpi",
+ "title": "史晨前碑",
+ "writer": "",
+ "script": "隷書",
+ "era": "後漢",
+ "country": "中国",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "books/npm-k000123",
+   "title": "漢史晨前碑 軸 (國立故宮博物院)",
+   "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000123_%E6%BC%A2%E5%8F%B2%E6%99%A8%E5%89%8D%E7%A2%91_%E8%BB%B8.pdf",
+   "credit": "漢史晨前碑 軸。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw (Wikimedia Commons の PDF「NPM-故帖000123 漢史晨前碑 軸」から)",
+   "frames": [
+    {
+     "file": "books/npm-k000123/images/001.jpg",
+     "thumb": "books/npm-k000123/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2151,
+     "height": 3255,
+     "rect": [
+      150,
+      170,
+      1470,
+      2895
+     ]
+    },
+    {
+     "file": "books/npm-k000123/images/002.jpg",
+     "thumb": "books/npm-k000123/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 3056,
+     "height": 2291,
+     "rect": [
+      200,
+      170,
+      2730,
+      2121
+     ]
+    },
+    {
+     "file": "books/npm-k000123/images/003.jpg",
+     "thumb": "books/npm-k000123/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 3056,
+     "height": 2291,
+     "rect": [
+      200,
+      0,
+      2730,
+      2291
+     ]
+    },
+    {
+     "file": "books/npm-k000123/images/004.jpg",
+     "thumb": "books/npm-k000123/thumbs/004.jpg",
+     "page": "004.jpg",
+     "width": 3056,
+     "height": 2291,
+     "rect": [
+      175,
+      0,
+      2715,
+      2100
+     ]
+    },
+    {
+     "file": "books/npm-k000123/images/005.jpg",
+     "thumb": "books/npm-k000123/thumbs/005.jpg",
+     "page": "005.jpg",
+     "width": 1879,
+     "height": 3725,
+     "rect": [
+      10,
+      10,
+      1849,
+      3705
+     ]
+    }
+   ]
+  }
+ ]
+}
