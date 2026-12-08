@@ -1,0 +1,25 @@
+{
+ "id": "w186",
+ "title": "史晨前碑",
+ "yomi": "ししんぜんぴ",
+ "aliases": [],
+ "writer": "",
+ "writerYomi": "",
+ "script": "隷書",
+ "era": "後漢",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "史晨前碑",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000123_%E6%BC%A2%E5%8F%B2%E6%99%A8%E5%89%8D%E7%A2%91_%E8%BB%B8.pdf",
+   "images": "5 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
